@@ -15,12 +15,12 @@ Navigate to the neural-style root directory `cd ~/neural-style` and execute the 
 ```
 th neural_style.lua -style_image <examples/inputs/image.jpg> -content_image <examples/inputs/image.jpg>
 ```
-## Download Style & Content Images
+#### Download Style & Content Images
 Search for images to use for both style and content and upload them to the `/examples/inputs` folder. You can use the command `wget` for this, to do so: 
 ```
 cd examples/inputs
 wget -O style_name http://your_url.com
 wget -O content_name http://your_url.com
 ```
-## Options
+#### Options
 For the full list of options go to https://github.com/jcjohnson/neural-style
