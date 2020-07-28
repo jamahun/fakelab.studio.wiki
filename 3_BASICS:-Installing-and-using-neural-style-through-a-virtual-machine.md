@@ -24,3 +24,8 @@ wget -O content_name http://your_url.com
 ```
 #### Options
 For the full list of options go to https://github.com/jcjohnson/neural-style
+
+### High Res Neural Style
+1. Use jcjohnson's [jcjohnson's bash script by following this address](https://raw.githubusercontent.com/jcjohnson/neural-style/master/examples/multigpu_scripts/starry_stanford.sh) and copying the raw code.
+
+
