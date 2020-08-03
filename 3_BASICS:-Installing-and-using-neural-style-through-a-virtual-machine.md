@@ -26,6 +26,13 @@ wget -O content_name http://your_url.com
 For the full list of options go to https://github.com/jcjohnson/neural-style
 
 ### High Res Neural Style
-1. Use jcjohnson's [jcjohnson's bash script by following this address](https://raw.githubusercontent.com/jcjohnson/neural-style/master/examples/multigpu_scripts/starry_stanford.sh) and copying the raw code.
+Navigate to `/examples/multigpu_scripts/starry_stanford.sh` and open the file so that you can edit the text
+1. Using Jupyter Lab, edit the .sh file and make the following changes:
+```
+STYLE_IMAGE=examples/inputs/<styleName.jpg>
+CONTENT_IMAGE=examples/inputs/<contentName.jpg>
+```
+2. Save the .sh file and then execute it by using the command `sh starry_stanford.sh`
+
 
 
