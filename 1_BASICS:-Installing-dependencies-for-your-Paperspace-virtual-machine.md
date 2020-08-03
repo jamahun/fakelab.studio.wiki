@@ -1,9 +1,9 @@
 Follow the instructions to set up your new paperspace virtual machine with all the required dependencies.
 
 1. Run the .sh file located at https://gist.github.com/jamahun/49d9c9be9fc95acc059c9537d2414758 by executing the following command inside your linux terminal:
-
-`bash <(curl -s https://gist.githubusercontent.com/jamahun/49d9c9be9fc95acc059c9537d2414758/raw/64acfd164c2cd6996a54c89bdd315d76296928e8/paperspace_torch.sh)`
-
+```
+curl -s https://gist.githubusercontent.com/jamahun/49d9c9be9fc95acc059c9537d2414758/raw/64acfd164c2cd6996a54c89bdd315d76296928e8/paperspace_torch.sh
+```
 2. Install the latest [CUDNN from NVIDIA](https://developer.nvidia.com/rdp/cudnn-download) (requires free account). As of today, the latest version is cuDNN v8.0.2 (July 24, 2020) for CUDA 11.0, download for Linux [x86_64] and then copy to cuda folders like so:
 
 ```
