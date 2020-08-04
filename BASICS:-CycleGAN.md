@@ -5,7 +5,7 @@ cd CycleGAN
 ```
 
 ### Upload Data Images
-1.Make the following directory `CycleGAN/datasets/fakelabCG` 
+1. Make the following directory `CycleGAN/datasets/fakelabCG` 
 2. Inside this directory create 2 folders called `trainA` and `trainB`. Upload your training images in to the relevant folders.
 
 2. Create a shell script `train_cyclegan.sh` to execute training
