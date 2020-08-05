@@ -1,7 +1,7 @@
 Note that most of these instructions are a simplified version of the [instaLooter](https://github.com/althonos/instaLooter) git 
 
 ## Installation
-The following will install instaLooter on a linux machine from scratch. Note that most of these instructions are from the [instaLooter online documentation](http://instalooter.readthedocs.io/en/latest/usage.html). If you are using our ACADIA ML Image you can skip these steps - instaLooter is already installed for you.
+The following will install instaLooter on a linux machine from scratch. Note that most of these instructions are from the [instaLooter online documentation](http://instalooter.readthedocs.io/en/latest/usage.html). 
 
 ```bash
 pip install --user instaLooter
