@@ -21,10 +21,10 @@ Once you have signed up to instagram execute the command `instalooter login` and
 
 ### Usage
 ```
-instaLooter <username> [<directory>] [options]
-instaLooter hashtag <hashtag> <directory> [options]
-instaLooter post <post_token> <directory> [options]
-instaLooter batch <batch_file>
+instalooter <username> [<directory>] [options]
+instalooter hashtag <hashtag> <directory> [options]
+instalooter post <post_token> <directory> [options]
+instalooter batch <batch_file>
 ```
 ### Examples
 
@@ -33,5 +33,26 @@ To download all pictures from the uglybelgianhouses instagram profile into the c
 
 To download all pictures from the #concrete hashtag into the current directory in a folder named scrape01:
 `instaLooter hashtag concrete scrape01`
+
+## Use bing scraper to download large amounts of images
+
+### Update your chrome by clicking on chrome kebab menu button > About Chrome
+  https://chromedriver.chromium.org/downloads download the relevant version
+  Save the chromedriver_win32.zip to C:\Software
+  Unzip chromedriver_win32.zip, the file should be chromedriver.exe
+
+### Install the required python package
+In the your cmnder terminal execute the function:
+`pip install tqdm`
+
+### Download the bing scraper
+`git clone https://github.com/ultralytics/google-images-download`
+
+### Run the python script to download images
+```
+cd google-images-download
+python bing_scraper.py --search "[enter keyword]" --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
+```
+
 
 
