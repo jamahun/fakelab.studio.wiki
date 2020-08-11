@@ -57,3 +57,25 @@ pip install -U -r requirements.txt
 cd google-images-download
 python bing_scraper.py --search '[enter keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
 ```
+
+## Unzip
+Use tar command to unzip a .zip file in the current working directory
+```
+tar xvf file.zip
+```
+Use the following syntax to extract to a specific destination directory
+```
+tar xvf file.zip -C /destination/directory/
+```
+Install unrar to extract .rar files
+```
+sudo apt-get install unrar
+```
+Use unrar to extract .rar file in the current working directory
+```
+unrar e file.rar
+```
+Use unrar to extract .tat file to a specific destination directory
+```
+unrar e file.rar /destination/directory/
+```
