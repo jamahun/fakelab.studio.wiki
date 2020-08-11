@@ -37,3 +37,6 @@ In the terminal execute the following:
 th -ldisplay.start 8000 0.0.0.0
 ```
 Then open a web browser in the paperspace virtual desktop and open this URL `http://localhost:8000`
+
+....
+https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix - fix this tomorrow.
