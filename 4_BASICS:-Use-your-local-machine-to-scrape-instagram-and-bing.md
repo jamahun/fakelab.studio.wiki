@@ -46,7 +46,10 @@ In the your cmnder terminal execute the function:
 `pip install tqdm`
 
 ### Download the bing scraper
-`git clone https://github.com/ultralytics/google-images-download`
+`
+```git clone https://github.com/ultralytics/google-images-download`
+pip install -U -r requirements.txt
+```
 
 ### Download chromedriver
 1. Update your chrome by clicking on chrome kebab menu button > About Chrome
