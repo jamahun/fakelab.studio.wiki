@@ -35,33 +35,25 @@ To download all pictures from the #concrete hashtag into the current directory i
 `instaLooter hashtag concrete scrape01`
 
 ## Use bing scraper to download large amounts of images
-
-### Update your chrome by clicking on chrome kebab menu button > About Chrome
-  https://chromedriver.chromium.org/downloads download the relevant version
-  Save the chromedriver_win32.zip to C:\Software
-  Unzip chromedriver_win32.zip, the file should be chromedriver.exe
-
-### Install the required python package
-In the your cmnder terminal execute the function:
-`pip install tqdm`
+We will be using the documentation on the git in this link:  https://github.com/ultralytics/google-images-download
 
 ### Download the bing scraper
-```git clone https://github.com/ultralytics/google-images-download`
+`git clone https://github.com/ultralytics/google-images-download`
+
+### Install the required python packages
+```
+cd google-images-download
 pip install -U -r requirements.txt
 ```
 
 ### Download chromedriver
 1. Update your chrome by clicking on chrome kebab menu button > About Chrome
-2. https://chromedriver.chromium.org/downloads download the relevant version
-3. Save the chromedriver_win32.zip to C:\Software
+2. Go to https://chromedriver.chromium.org/downloads download the relevant version
+3. Save the chromedriver_win32.zip to a location on your local machine. In this example we will use C:\Software
 4. Unzip chromedriver_win32.zip, the file should be chromedriver.exe
-
 
 ### Run the python script to download images
 ```
 cd google-images-download
-python bing_scraper.py --search "[enter keyword]" --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
+python bing_scraper.py --search '[enter keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
 ```
-
-
-
