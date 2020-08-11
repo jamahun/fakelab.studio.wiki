@@ -48,6 +48,13 @@ In the your cmnder terminal execute the function:
 ### Download the bing scraper
 `git clone https://github.com/ultralytics/google-images-download`
 
+### Download chromedriver
+1. Update your chrome by clicking on chrome kebab menu button > About Chrome
+2. https://chromedriver.chromium.org/downloads download the relevant version
+3. Save the chromedriver_win32.zip to C:\Software
+4. Unzip chromedriver_win32.zip, the file should be chromedriver.exe
+
+
 ### Run the python script to download images
 ```
 cd google-images-download
