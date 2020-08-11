@@ -27,15 +27,6 @@ cd CycleGAN
 3. Upload the relevant datasets to both folders, cycleGAN will train your model in both directions from trainAtotrainB and from trainBtotrainA
 
 ### Train a Model
-1. Create a shell script `train_cyclegan.sh` to execute training
 ```
-dataset_name=fakelabCG
-model_name=fakelabCG
-
-python train.py --dataroot ./datasets/$dataset_name --name $model_name --model cycle_gan --no_dropout --display_freq 10
+DATA_ROOT=./datasets/fakelabCG name=fakelabCG th train.lua
 ```
-
-Make the file executable by right click > properties > permissions or `chmod +x train_cyclegan.sh`  
-
-Start training with `bash train_cyclegan.sh`  
-Start the display with `bash display.sh`
