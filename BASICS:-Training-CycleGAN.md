@@ -7,6 +7,9 @@ git clone https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix
 cd pytorch-CycleGAN-and-pix2pix
 ```
 
+### Install Dependencies
+`pip install -r requirements.txt`
+
 ### Upload Data Images
 1. Make the following directory `~/pytorch-CycleGAN-and-pix2pix/datasets/fakelabCG` 
 2. Inside this directory create 2 folders called `trainA` and `trainB`. Upload your training images in to the relevant folders.
