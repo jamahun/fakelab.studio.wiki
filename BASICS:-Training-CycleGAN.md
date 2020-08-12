@@ -22,7 +22,7 @@ cd CycleGAN
 ```
 
 ### Upload Data Images
-1. Make the following directory `CycleGAN/datasets/fakelabCG` 
+1. Make the following directory `~/CycleGAN/datasets/fakelabCG` 
 2. Inside this directory create 2 folders called `trainA` and `trainB`. 
 3. Upload the relevant datasets to both folders, cycleGAN will train your model in both directions from trainAtotrainB and from trainBtotrainA
 
