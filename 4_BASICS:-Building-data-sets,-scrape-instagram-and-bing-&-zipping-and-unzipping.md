@@ -59,9 +59,10 @@ sudo easy_install pip
 4. Unzip chromedriver_win32.zip, the file should be chromedriver.exe
 
 ### Run the python script to download images
+When specifying the keyword uses +'s instead of spaces ie 'gaudi+facades' instead of 'gaudie facades'
 ```
 cd google-images-download
-python bing_scraper.py --search '[enter keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
+python bing_scraper.py --search '[enter+keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
 ```
 
 ## Unzip
