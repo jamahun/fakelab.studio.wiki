@@ -46,6 +46,12 @@ cd google-images-download
 pip install -U -r requirements.txt
 ```
 
+### Mac Users
+To install pip on MACOSX
+```
+sudo easy_install pip
+```
+
 ### Download chromedriver
 1. Update your chrome by clicking on chrome kebab menu button > About Chrome
 2. Go to https://chromedriver.chromium.org/downloads download the relevant version
