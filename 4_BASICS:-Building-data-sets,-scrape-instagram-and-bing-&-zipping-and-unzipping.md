@@ -65,6 +65,10 @@ cd google-images-download
 python bing_scraper.py --search '[enter+keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe" 
 ```
 ### List of arguments:
+To add more specificity to your search include arguments from the following list. You just need to ad a `--` in front of the argument you wish to use. ie. to add a specific file format type
+```
+--fornmat jpg
+```
 https://google-images-download.readthedocs.io/en/latest/arguments.html
 
 ## Unzip
