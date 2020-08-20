@@ -12,3 +12,10 @@ sudo cp cuda/lib64/* /usr/local/cuda/lib64/
 sudo cp cuda/include/cudnn.h /usr/local/cuda/include/
 ```
 For detailed instructions see the [NVIDIA installation guide](https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html)
+
+3. Install Anaconda
+Download the installation file and run shell script
+```
+wget https://repo.anaconda.com/archive/Anaconda3-2020.07-Linux-x86_64.sh
+sh Anaconda3-2020.07-Linux-x86_64.sh
+```
