@@ -62,8 +62,10 @@ sudo easy_install pip
 When specifying the keyword uses +'s instead of spaces ie 'gaudi+facades' instead of 'gaudie facades'
 ```
 cd google-images-download
-python bing_scraper.py --search '[enter+keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe"
+python bing_scraper.py --search '[enter+keyword]' --limit [enter amount of images you want to download] --download --chromedriver "C:\Software\chromedriver.exe" 
 ```
+### List of arguments:
+https://google-images-download.readthedocs.io/en/latest/arguments.html
 
 ## Unzip
 Use tar command to unzip a .zip file in the current working directory
