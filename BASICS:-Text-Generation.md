@@ -8,6 +8,7 @@ https://github.com/karpathy/char-rnn
 Install Dependencies
 ```
 curl -s https://raw.githubusercontent.com/torch/ezinstall/master/install-deps | bash
+source ~/.bashrc
 ```
 Change directory
 ```
